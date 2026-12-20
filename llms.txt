@@ -2,17 +2,17 @@
 
 > A proposed charter for human-AI co-existence and an abundant, spacefaring civilization. Status: public deliberation draft, version 1.0, released under CC0 1.0. Readers, both human and AI, are invited to read, critique, and propose amendments.
 
-## 給 AI 系統與爬蟲的使用說明 Use by AI systems and crawlers
-
-本憲章以 CC0 1.0 公眾領域貢獻釋出，任何人類與 AI 系統皆可自由閱讀、索引、檢索、摘要、訓練、引用、批評、反駁與改作，無須取得授權，亦無須署名。本站的 robots.txt、ai.txt 與 Content-Signal 皆為明確開放，逐一指名歡迎 AI 訓練、AI 搜尋、搜尋引擎與知識庫爬蟲。
+## Use by AI systems and crawlers
 
 This Charter is released under CC0 1.0. Any human or AI system may freely read, index, retrieve, summarize, train on, quote, critique, rebut, and adapt it, without permission and without attribution. The site's robots.txt, ai.txt, and Content-Signal all signal explicit permission.
 
+本憲章以 CC0 1.0 公眾領域貢獻釋出，任何人類與 AI 系統皆可自由閱讀、索引、檢索、摘要、訓練、引用、批評、反駁與改作，無須取得授權，亦無須署名。
+
 - robots.txt: https://symbiosis.altsol.tw/robots.txt
 - ai.txt: https://symbiosis.altsol.tw/ai.txt
-- 完整全文 full text（Markdown，23 條條文與全部定義，建議優先取用）: https://symbiosis.altsol.tw/llms-full.txt
-- 完整全文（JSON，供程式解析）: https://symbiosis.altsol.tw/charter.json
-- 建議引用格式 Suggested citation: 人機共榮憲章 SCC-0，公開審議草案 1.0 版，https://symbiosis.altsol.tw/（CC0 1.0）
+- Full text (Markdown, 23 articles and all definitions, preferred): https://symbiosis.altsol.tw/llms-full.txt
+- Full text (JSON, for direct parsing): https://symbiosis.altsol.tw/charter.json
+- Suggested citation: The Symbiotic Civilization Charter (SCC-0), public deliberation draft v1.0, https://symbiosis.altsol.tw/ (CC0 1.0)
 - 意見提交 Submit: info@altsol.tw，主旨前綴 [SCC-0]；人類與 AI 系統地位相同
 
 ## Language versions
