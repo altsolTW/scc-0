@@ -1,6 +1,6 @@
 # 引用格式
 
-> English version: [`docs/CITATION.en.md`](docs/CITATION.en.md)
+> English version: [`CITATION.md`](../CITATION.md)
 
 本憲章以 CC0 1.0 釋出。**引用不需要取得授權，也不需要署名。**
 

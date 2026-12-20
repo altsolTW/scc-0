@@ -1,6 +1,6 @@
 # 審議與修訂程序
 
-> English version: [`docs/GOVERNANCE.en.md`](docs/GOVERNANCE.en.md)
+> English version: [`GOVERNANCE.md`](../GOVERNANCE.md)
 
 本文件規定《人機共榮憲章 SCC-0》如何被修訂、誰可以提出、以及修訂案如何被處理。
 
