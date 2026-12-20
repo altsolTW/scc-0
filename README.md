@@ -1,6 +1,9 @@
 # The Symbiotic Civilization Charter (SCC-0)
 
-> 星際文明演進第一性原理與動態憲政總綱
+**This page:** English · [繁體中文](docs/README.zh-Hant.md)
+**Full charter in eight languages:** [English](charter/en.md) · [繁體中文](charter/zh.md) · [简体中文](charter/zhs.md) · [Español](charter/es.md) · [日本語](charter/ja.md) · [한국어](charter/ko.md) · [Português](charter/pt.md) · [Русский](charter/ru.md) · [website](https://symbiosis.altsol.tw/en/)
+
+> First principles of interstellar civilization and a dynamic constitutional order.
 
 **A proposed charter for human-AI co-existence and an abundant, spacefaring civilization.**
 
