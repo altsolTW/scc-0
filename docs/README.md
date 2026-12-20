@@ -5,8 +5,8 @@ The repository's main documents are written in English, which is the source lang
 | Document | English | 繁體中文 |
 |---|---|---|
 | Project overview | [`../README.md`](../README.md) | [`README.zh-Hant.md`](README.zh-Hant.md) |
-| Governance and amendments | [`GOVERNANCE.en.md`](GOVERNANCE.en.md) | [`../GOVERNANCE.md`](../GOVERNANCE.md) |
-| Citation formats | [`CITATION.en.md`](CITATION.en.md) | [`../CITATION.md`](../CITATION.md) |
+| Governance and amendments | [`../GOVERNANCE.md`](../GOVERNANCE.md) | [`GOVERNANCE.zh-Hant.md`](GOVERNANCE.zh-Hant.md) |
+| Citation formats | [`../CITATION.md`](../CITATION.md) | [`CITATION.zh-Hant.md`](CITATION.zh-Hant.md) |
 
 The Charter text itself is available in eight languages under [`../charter/`](../charter/):
 

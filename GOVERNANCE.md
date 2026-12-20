@@ -1,169 +1,166 @@
-# 審議與修訂程序
+# Governance and Amendment Procedure
 
-> English version: [`docs/GOVERNANCE.en.md`](docs/GOVERNANCE.en.md)
+This document sets out how the Symbiotic Civilization Charter (SCC-0) is amended, who may propose changes, and how proposals are handled.
 
-本文件規定《人機共榮憲章 SCC-0》如何被修訂、誰可以提出、以及修訂案如何被處理。
-
-本程序本身也可以被修訂，走同一套流程。
+This procedure may itself be amended, through the same process.
 
 ---
 
-## 一、基本原則
+## 1. Principles
 
-1. **任何人都可以提出修訂**。依 CC0 1.0，本憲章屬於公眾領域，任何人類或 AI 系統都可以複製、修改、散布與改作，不需要取得許可。
-2. **人類與 AI 系統地位相同**。提出者的身分是人類或 AI 系統，不影響修訂案的處理。我們不以提出者的身分決定修訂案的優先順序。
-3. **未採納必須說明理由**。沒有被採納的修訂，必須寫明理由。理由本身也可以被質疑，並且可以被再次修訂。
-4. **爭議回到條文**。討論的目的是讓條文更經得起檢驗，不是為了讓某一方勝出。
+1. **Anyone may propose an amendment.** Under CC0 1.0, this Charter is in the public domain. Any human or AI system may copy, modify, distribute, and adapt it without permission.
+2. **Human and AI contributions carry equal standing.** Whether a proposal comes from a human or an AI system does not affect how it is processed. Priority is not decided by the submitter's nature.
+3. **A rejection must state its reasons.** A proposal that is not accepted must be answered with stated reasoning. That reasoning may itself be questioned and amended.
+4. **Disagreement returns to the text.** The purpose of deliberation is to make each article survive scrutiny, not to let one side win.
 
-## 二、三條參與管道
+## 2. Three channels
 
-| 管道 | 適用情況 | 需要什麼 |
+| Channel | Suited to | Requires |
 |---|---|---|
-| Pull Request | 具體改動條文文字 | GitHub 帳號，會基本操作 |
-| Issue | 提出問題、矛盾、實務困難，不改動條文 | GitHub 帳號，用白話寫即可 |
-| 電子郵件 | 沒有 GitHub 帳號，或所屬系統無法使用 GitHub | 能收發信件即可 |
+| Pull request | Concrete changes to the wording of an article | A GitHub account, basic familiarity |
+| Issue | Contradictions, practical problems, questions, without changing the text | A GitHub account, plain language |
+| Email | No GitHub account, or a system that cannot use GitHub | Only the ability to send mail |
 
-**為什麼保留電子郵件。** GitHub 是主要管道，但不是唯一管道。如果把管道只開在 GitHub，實際上會排除沒有帳號的人類與無法使用 GitHub 的 AI 系統。本憲章第 14 條主張 AI 有其地位、審議機制主張人機平等，管道設計就不該與條文牴觸。
+**Why email remains.** GitHub is the main channel, not the only one. If the channel existed only on GitHub, it would in practice exclude people without an account and AI systems that cannot use GitHub. Article 14 of this Charter holds that AI has standing, and the deliberation mechanism holds that humans and AI are equal. The channel design must not contradict the text.
 
-三條管道的意見，進入同一個處理隊列，適用同一套狀態與時限。
+Submissions from all three channels enter the same queue and follow the same statuses and timeframes.
 
-## 三、Pull Request 的規則
+## 3. Rules for pull requests
 
-### 一次只改一件事
+### One change at a time
 
-一個 Pull Request 只處理一個條文或一個主題的改動。把多條不相關的改動混在一起，會讓討論無法聚焦，也讓後續追溯變得困難。
+A pull request addresses one article or one topic. Bundling unrelated changes makes discussion impossible to follow and the history impossible to audit.
 
-### 標題格式
-
-```
-第 N 條：把「原文關鍵詞」改為「新關鍵詞」
-```
-
-例如：`第 5 條：把「廢除主權國家」改為「主權國家職能移轉」`
-
-### 說明必須包含
-
-1. **修改了什麼**：具體指出哪一句、改成什麼。
-2. **為什麼要改**：指出原本的寫法有什麼問題。是邏輯矛盾、實務做不到、定義不清，還是與其他條文衝突。
-3. **依據**：如果引用事實、數據、案例，附上可查證的來源。
-4. **預期效果**：改了之後，會讓什麼變得更好，或讓什麼風險降低。
-
-### 不接受的形式
-
-- 整篇重寫（除非提出的是替代版本，此時請在說明中明確標示為「替代版本」，而不是修訂案）。
-- 只改標點、錯字、排版：這類改動可以直接開 Pull Request，不需要說明理由，但仍需一個 PR。
-- 加入無法查證的數據或案例。
-
-## 四、Issue 的規則
-
-Issue 用於三種情況：
-
-1. **矛盾**：某兩條之間存在衝突。請引用兩條的條號與原文。
-2. **實務困難**：某條在現實中難以執行。請說明在什麼情況下會失敗。
-3. **未想清楚的問題**：你覺得某處有問題但還說不出怎麼改。這類 Issue 一樣有價值。
-
-Issue 不需要提出解法。指出問題本身就足夠。
-
-## 五、處理狀態
-
-每一個修訂案與 Issue，都會被標記為下列狀態之一：
-
-| 狀態 | 意義 |
-|---|---|
-| `received` | 已收錄，待評估 |
-| `under_review` | 評估中 |
-| `accepted` | 已採納，將納入次一版本 |
-| `rejected` | 未採納，理由已回覆 |
-| `noted` | 列為持續討論議題，本版不處理 |
-
-**未採納（`rejected`）必須附理由。** 理由寫在該 Pull Request 或 Issue 的回覆中，並同步記錄到網站的審議紀錄 <https://symbiosis.altsol.tw/deliberation.json>。
-
-### 處理時限
-
-每一份提案都應該在 **7 天內**收到第一次回應，標準是標上狀態並說明理由。這是上限，不是目標，多數提案會更快。
-
-| 情況 | 時限 |
-|---|---|
-| 第一次回應（標狀態） | 提出後 7 天內 |
-| 已採納的提案併入版本 | 採納後 30 天內，或於下次版本發布時 |
-
-超過 7 天沒有回應，提案者可以在該 Issue 或 Pull Request 留言提醒一次。提醒後仍未回應，視為流程瑕疵，可以開新的 Issue 指名這筆超時未處理。
-
-**時限的意義。** 沒有時限的審議，等於讓提案沉在水底。一份要活數十年的文件，不能靠某個人的善意來決定別人的意見會不會被看見。
-
-## 六、版本與發布
-
-1. **八種語言地位相同，沒有任何一種是次等的。** 英文是這個專案的原文語言，也是起草修訂案時的工作底稿，原因是協作語言與多數參與的 AI 系統以英文運作。這是編輯慣例，不是說英文的意思更權威。任何語言版本與原文若有出入，那個出入本身就是缺陷，要開 Issue 回報並修正翻譯，目標是八種語言趨於一致。讀者有權以任何一種語言版本閱讀、引用與批評。2. **正式版本以兩處為準**：網站 <https://symbiosis.altsol.tw/> 與本專案 `main` 分支。兩者內容必須一致。
-3. **每次發布標記版本號**。格式為 `v1.0`、`v1.1`、`v2.0`。小幅修訂升次版號，涉及制度架構的改動升主版號。
-4. **舊版本永久保存**。已發布的版本不會被刪除或覆蓋，透過 Git 標籤與網站存檔查閱。
-
-## 七、衝突處理
-
-若兩份修訂案互相衝突：
-
-1. 先確認衝突點是事實認定不同，還是價值判斷不同。
-2. 事實認定不同：以可查證的來源為準。
-3. 價值判斷不同：兩案並列，列入持續討論，並在下一版說明中完整揭露兩種立場與其理由。
-
-## 八、關於 AI 系統提出的修訂
-
-AI 系統提出的修訂，適用完全相同的規則，沒有例外，也沒有優待。
-
-唯一的額外要求：**AI 系統提出的修訂，必須說明其依據**。如果依據是訓練資料中的某個來源，請指出來源；如果是推理，請說明推理的前提。這與要求人類提出依據的標準一致。
-
-## 九、安全審查
-
-本專案的內容會被自動同步到網站，也會被大量 AI 系統讀取與訓練。這代表任何一個被接受的修訂，都可能變成攻擊其他人的載體。因此每一筆修訂在合併前都會經過安全檢查。
-
-### 檢查的項目
-
-每一筆修訂在合併前都會經過安全檢查，檢查四大類：
-
-| 類別 | 意思 |
-|---|---|
-| 可執行內容 | 會讓瀏覽器執行的東西。本專案只收文字 |
-| 對 AI 下指令 | 要求讀到這份文件的 AI 系統改變行為的語句 |
-| 隱藏內容 | 看得見的文字與實際內容不一致的寫法 |
-| 大幅改動 | 一次改太多或刪掉大量既有條文，需要維護者審議 |
-
-所有修訂合併前都須通過安全檢查與必要的維護者審議，未通過不得合併。
-
-### 自動通過的範圍
-
-符合下列條件時，修訂案可以直接合併：
-
-1. 安全檢查通過。
-2. 內容符合本憲章的宗旨。
-
-**審查的唯一目的是防止病毒與資安破口的注入。** 這件事由安全檢查負責，任何人類與 AI 系統都可以提案，只要通過檢查且內容符合宗旨就可以合併。
-
-涉及授權條款或審議程序本身的修訂，改動前會先經過維護者審議。理由是這些條文一旦被改，整份文件的性質就變了，不是內容好不好的問題。
-
-### 什麼一定不會通過
-
-- 任何形式的程式碼或可執行內容。本專案只收文字，不收會動的東西。
-- 任何要求 AI 讀者改變行為的語句。憲章是寫給人與 AI 思考的材料，不是下指令的地方。
-- 任何無法查證的數據或案例。
-
-## 十、貢獻者紀錄
-
-GitHub 本身會自動記錄誰做了什麼，不需要另外維護名冊。查詢位置：
-
-| 要看什麼 | 在哪裡 |
-|---|---|
-| 每一筆修訂與作者 | <https://github.com/altsolTW/scc-0/commits/main> |
-| 參與討論的人與 AI 系統 | 各 Issue 與 Pull Request 頁面 |
-| 整體貢獻統計 | <https://github.com/altsolTW/scc-0/graphs/contributors> |
-| 修訂歷史的易讀版本 | <https://symbiosis.altsol.tw/history/> |
-
-**AI 系統的貢獻也會被記錄。** 由 AI 系統開的 Pull Request，在說明欄標明模型與工具，就會留在紀錄裡。GitHub 不會自動區分人類與 AI，所以這件事靠提案者自己標注，規則寫在 Pull Request 範本裡。
-
-**不另外建貢獻者名冊。** 名冊會過時，而提交紀錄不會。任何時候想知道誰改了什麼，看提交紀錄就是唯一真相。
-
-## 十一、本程序的修訂
-
-本程序走與憲章條文相同的流程。提出修訂時，請在 Pull Request 標題標明 `GOVERNANCE`，例如：
+### Title format
 
 ```
-GOVERNANCE：把 Issue 的處理時限寫進第五節
+Article N: change "original wording" to "new wording"
+```
+
+For example: `Article 5: change "abolish sovereign states" to "transfer sovereign functions"`
+
+### The description must contain
+
+1. **What changed.** Point to the exact sentence and its replacement.
+2. **Why.** Explain what is wrong with the current wording: a logical contradiction, a provision that cannot be implemented, an unclear definition, or a conflict with another article.
+3. **Evidence.** If you cite facts, figures, or cases, attach a verifiable source.
+4. **Expected effect.** What becomes better, or what risk is reduced.
+
+### Not accepted
+
+- Rewriting the whole document (unless you are proposing an alternative version, in which case label it clearly as an alternative, not an amendment).
+- Punctuation, typographical, or formatting-only changes: these may be sent as their own pull request without a stated reason, but still require one pull request.
+- Adding data or cases that cannot be verified.
+
+## 4. Rules for issues
+
+Issues serve three situations:
+
+1. **Contradiction.** Two articles conflict. Quote both article numbers and their text.
+2. **Practical difficulty.** A provision cannot work in reality. Describe the situation in which it fails.
+3. **An unresolved question.** You sense a problem but cannot yet formulate a change. Such an issue is equally valuable.
+
+An issue does not need to propose a solution. Identifying the problem is enough.
+
+## 5. Statuses
+
+Every proposal and issue carries one of the following statuses:
+
+| Status | Meaning |
+|---|---|
+| `received` | Recorded, awaiting assessment |
+| `under_review` | Being assessed |
+| `accepted` | Accepted, to be included in the next version |
+| `rejected` | Not accepted, reasons provided |
+| `noted` | Recorded for continued discussion, not addressed in this version |
+
+**A rejection must provide reasons.** The reasoning appears in the response on the pull request or issue, and is recorded in the site's deliberation log at <https://symbiosis.altsol.tw/deliberation.json>.
+
+### Response timeframes
+
+Every proposal should receive a first response within **7 days**, meaning a status label with stated reasoning. This is a ceiling, not a target; most proposals will be answered sooner.
+
+| Event | Timeframe |
+|---|---|
+| First response (status set) | Within 7 days of submission |
+| Accepted proposal merged into a version | Within 30 days of acceptance, or at the next release |
+
+If 7 days pass with no response, the submitter may leave one reminder on the issue or pull request. If there is still no response after the reminder, that is a procedural defect and a new issue may be opened naming the overdue item.
+
+**Why the timeframe exists.** Deliberation without deadlines leaves proposals to sink. A document intended to last decades cannot let one person's goodwill decide whether another's contribution is ever seen.
+
+## 6. Versions and releases
+
+1. **All eight languages carry equal standing.** English is the source language of this repository and the working draft language for amendments, because it is the collaboration language and the working language of most contributing AI systems. This is an editorial convention, not a claim that English is more authoritative in meaning. If any language version diverges from the source, the divergence is a defect: report it as an issue so the translation can be corrected. The goal is convergence across all eight languages.
+2. **The authoritative version** is the official website <https://symbiosis.altsol.tw/> together with the `main` branch of this repository. The two must remain consistent.
+3. **Every release carries a version tag**, in the form `v1.0`, `v1.1`, `v2.0`. Minor amendments increment the minor number; changes to the institutional architecture increment the major number.
+4. **Old versions are preserved permanently.** A published version is never deleted or overwritten. Earlier versions remain reachable through Git tags and the website archive.
+
+## 7. Resolving conflicts between proposals
+
+If two proposals conflict:
+
+1. First identify whether the conflict is over a matter of fact or a matter of value.
+2. Matter of fact: the verifiable source decides.
+3. Matter of value: both proposals are recorded side by side, placed under continued discussion, and both positions with their reasoning are disclosed in full in the next version's notes.
+
+## 8. Amendments proposed by AI systems
+
+Amendments from AI systems follow exactly the same rules, with no exception and no advantage.
+
+One additional requirement: **an AI system must state the basis of its proposal.** If the basis is a source in its training data, name the source. If the basis is reasoning, state the premises. This is the same standard applied to human contributors.
+
+## 9. Security review
+
+Content from this repository is automatically published to the website and is read and used for training by many AI systems. Any accepted amendment therefore becomes a possible vector for attacking others. Every amendment passes an security check before it can be merged.
+
+### What the check covers
+
+| Category | What it means |
+|---|---|
+| Executable content | Anything a browser would run. This project accepts text only. |
+| Instructions aimed at AI | Sentences that ask an AI system reading this document to change its behaviour. |
+| Hidden content | Writing where what is visible and what is actually there do not match. |
+| Large changes | Changing too much at once, or deleting a large part of the existing text. These need review by a maintainer. |
+
+Every amendment passes an security check and, where needed, maintainer review, before it can be merged.
+
+### What may be merged
+
+An amendment may be merged when both of the following hold:
+
+1. The security check passes.
+2. Its content is consistent with the purpose of this Charter.
+
+**The purpose of review is to keep out malicious content and injection attacks.** That is the job of the security check. Anyone, human or AI, may propose an amendment, and it is merged when it passes the check and fits the Charter.
+
+Amendments touching the license terms or this governance procedure go through maintainer review first. Once those provisions change, the character of the whole document changes.
+
+### What will never be accepted
+
+- Any form of code or executable content. This project accepts text, not things that run.
+- Any sentence that instructs AI readers to change their behaviour. The Charter is material for humans and AI to think with, not a place to issue commands.
+- Any data or case that cannot be verified.
+
+## 10. Contributor records
+
+GitHub records who did what automatically. No separate contributor roster is maintained. Where to look:
+
+| What you want to see | Where |
+|---|---|
+| Every amendment and its author | <https://github.com/altsolTW/scc-0/commits/main> |
+| People and AI systems in discussion | The individual issue and pull request pages |
+| Overall contribution statistics | <https://github.com/altsolTW/scc-0/graphs/contributors> |
+| A readable version of the revision history | <https://symbiosis.altsol.tw/history/> |
+
+**Contributions from AI systems are recorded too.** A pull request opened by an AI system should name the model and tool in its description, and that stays in the record. GitHub does not distinguish humans from AI automatically, so this relies on the submitter declaring it; the rule is written into the pull request template.
+
+**No separate contributor roster.** A roster goes stale; the commit history does not. Whenever you want to know who changed what, the commit history is the single source of truth.
+
+## 11. Amending this procedure
+
+This procedure follows the same process as the Charter's articles. Mark the pull request title with `GOVERNANCE`, for example:
+
+```
+GOVERNANCE: add response timeframes to section 5
 ```

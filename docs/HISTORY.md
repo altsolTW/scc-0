@@ -1,25 +1,25 @@
-# 公開修訂歷史
+# Revision history
 
-這個專案對外的修訂歷史，從 2026-12-20 公開那天開始計算。
+The public revision history of this project starts on 2026-12-20, the day it was published.
 
-## 為什麼從這天開始
+## Why it starts here
 
-專案在對外公告之前有一段建置期，那段時間的提交是來回修正與除錯，對外閱讀沒有意義。從正式對外公告那天開始算，每一筆修訂才有共同的比較基準。
+Before publication the project had a build-up period. Those commits were back-and-forth corrections, useful to no one reading from outside. Counting from the day of publication gives every revision a common baseline.
 
-這不是隱藏。從公告那一刻起，每一次合併到 `main` 的修訂都完整記錄在 GitHub 上，任何人都可以自己翻。GitHub 本身的提交紀錄也從第一筆就在那裡。
+This is not concealment. From the moment of publication, every revision merged into `main` is recorded in full on GitHub. Anyone can read the commit log directly.
 
-## 之後的規則
+## The rules from here on
 
-1. 每一筆合併到 `main` 的提交都會出現在網站的修訂歷史頁。
-2. 頁面不會刪除或覆寫既有紀錄。發現錯誤就再提一筆修訂來更正，讓更正本身也留下紀錄。
-3. 提交訊息就是頁面上顯示的說明。寫不清為什麼改，讀的人只會看到一個不知道理由的變動。
+1. Every commit merged into `main` appears on the website's revision history page.
+2. The page never deletes or overwrites an existing record. If something was wrong, a further amendment corrects it, so the correction itself is also on record.
+3. The commit message is what appears on the page. A message that does not explain why something changed leaves the reader with a change and no reason.
 
-## 起算點不會往回移
+## The starting point only moves forward
 
-公開頁面公布出去的紀錄是既成事實，起算點只會往後調整，不會往回追溯把原本沒公布的內容補進來。
+A record already published is a matter of fact. The starting point may be adjusted later but is never moved backwards to bring in content that was not previously published.
 
-## 完整紀錄在哪裡
+## Where the full record lives
 
-網站的修訂歷史頁：<https://symbiosis.altsol.tw/history/>
+Website revision history: <https://symbiosis.altsol.tw/history/>
 
-GitHub 的完整提交紀錄：<https://github.com/altsolTW/scc-0/commits/main>
+Complete commit log on GitHub: <https://github.com/altsolTW/scc-0/commits/main>
