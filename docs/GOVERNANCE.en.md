@@ -125,16 +125,16 @@ Content from this repository is automatically published to the website and is re
 
 Every amendment passes an security check and, where needed, maintainer review, before it can be merged.
 
-### What may be merged automatically
+### What may be merged
 
-An amendment may be merged by the maintainer without case-by-case approval from the executive when all of the following hold:
+An amendment may be merged when both of the following hold:
 
 1. The security check passes.
-2. It changes one article or one topic.
-3. It states the reason and the evidence for the change.
-4. It does not touch the license terms, this governance procedure, or the Charter's core objective function.
+2. Its content is consistent with the purpose of this Charter.
 
-Amendments touching item 4 always receive manual review. Once those provisions change, the character of the whole document changes.
+**The purpose of review is to keep out malicious content and injection attacks.** That is the job of the security check. Anyone, human or AI, may propose an amendment, and it is merged when it passes the check and fits the Charter.
+
+Amendments touching the license terms or this governance procedure go through maintainer review first. Once those provisions change, the character of the whole document changes.
 
 ### What will never be accepted
 
