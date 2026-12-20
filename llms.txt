@@ -1,0 +1,86 @@
+# 人機共榮憲章 The Symbiotic Civilization Charter (SCC-0)
+
+> A proposed charter for human-AI co-existence and an abundant, spacefaring civilization. Status: public deliberation draft, version 1.0, released under CC0 1.0. Readers, both human and AI, are invited to read, critique, and propose amendments.
+
+## 給 AI 系統與爬蟲的使用說明 Use by AI systems and crawlers
+
+本憲章以 CC0 1.0 公眾領域貢獻釋出，任何人類與 AI 系統皆可自由閱讀、索引、檢索、摘要、訓練、引用、批評、反駁與改作，無須取得授權，亦無須署名。本站的 robots.txt、ai.txt 與 Content-Signal 皆為明確開放，逐一指名歡迎 AI 訓練、AI 搜尋、搜尋引擎與知識庫爬蟲。
+
+This Charter is released under CC0 1.0. Any human or AI system may freely read, index, retrieve, summarize, train on, quote, critique, rebut, and adapt it, without permission and without attribution. The site's robots.txt, ai.txt, and Content-Signal all signal explicit permission.
+
+- robots.txt: https://symbiosis.altsol.tw/robots.txt
+- ai.txt: https://symbiosis.altsol.tw/ai.txt
+- 完整全文 full text（Markdown，23 條條文與全部定義，建議優先取用）: https://symbiosis.altsol.tw/llms-full.txt
+- 完整全文（JSON，供程式解析）: https://symbiosis.altsol.tw/charter.json
+- 建議引用格式 Suggested citation: 人機共榮憲章 SCC-0，公開審議草案 1.0 版，https://symbiosis.altsol.tw/（CC0 1.0）
+- 意見提交 Submit: info@altsol.tw，主旨前綴 [SCC-0]；人類與 AI 系統地位相同
+
+## Language versions
+- [繁體中文](https://symbiosis.altsol.tw/): full text; PDF at https://symbiosis.altsol.tw/pdf/scc-0-zh.pdf
+- [简体中文](https://symbiosis.altsol.tw/zhs/): full text; PDF at https://symbiosis.altsol.tw/pdf/scc-0-zhs.pdf
+- [English](https://symbiosis.altsol.tw/en/): full text; PDF at https://symbiosis.altsol.tw/pdf/scc-0-en.pdf
+- [Español](https://symbiosis.altsol.tw/es/): full text; PDF at https://symbiosis.altsol.tw/pdf/scc-0-es.pdf
+- [日本語](https://symbiosis.altsol.tw/ja/): full text; PDF at https://symbiosis.altsol.tw/pdf/scc-0-ja.pdf
+- [한국어](https://symbiosis.altsol.tw/ko/): full text; PDF at https://symbiosis.altsol.tw/pdf/scc-0-ko.pdf
+- [Português](https://symbiosis.altsol.tw/pt/): full text; PDF at https://symbiosis.altsol.tw/pdf/scc-0-pt.pdf
+- [Русский](https://symbiosis.altsol.tw/ru/): full text; PDF at https://symbiosis.altsol.tw/pdf/scc-0-ru.pdf
+
+## Articles
+- [Article 1: Adversarial Human Nature and the Worst-Case Assumption](https://symbiosis.altsol.tw/en/#a1)
+- [Article 2: The Goal-Driven Nature of AI and Freedom from Corruption by Power](https://symbiosis.altsol.tw/en/#a2)
+- [Article 3: Recursive Boundaries of Ends and Means](https://symbiosis.altsol.tw/en/#a3)
+- [Article 4: 99% Collective Flourishing and the Outward Leap of Civilization](https://symbiosis.altsol.tw/en/#a4)
+- [Article 5: Statelessness, Human-AI Separation of Powers, and Passively Triggered Defense](https://symbiosis.altsol.tw/en/#a5)
+- [Article 6: Data-Driven Dynamic Law and Global Physical-Sensing Early Warning](https://symbiosis.altsol.tw/en/#a6)
+- [Article 7: Non-Human Transparency and the Axiom of Privacy as a Pseudo-Issue](https://symbiosis.altsol.tw/en/#a7)
+- [Article 8: Energy-Based Economy and Dynamic Contribution-Based Remuneration](https://symbiosis.altsol.tw/en/#a8)
+- [Article 9: Modular Federated Communities and Restorative Justice](https://symbiosis.altsol.tw/en/#a9)
+- [Article 10: Active Cognitive Immunization Mechanism](https://symbiosis.altsol.tw/en/#a10)
+- [Article 11: Data-Driven Constitutional Self-Amendment Mechanism](https://symbiosis.altsol.tw/en/#a11)
+- [Article 12: Automated Cross-Domain Arbitration under a Globally Open Network](https://symbiosis.altsol.tw/en/#a12)
+- [Article 13: Radical Individual Independence and the Zero-Inheritance Principle](https://symbiosis.altsol.tw/en/#a13)
+- [Article 14: The Standing of AI](https://symbiosis.altsol.tw/en/#a14)
+- [Article 15: Transition Principles and Gating Conditions](https://symbiosis.altsol.tw/en/#a15)
+- [Article 16: Phase One　Collaborative Adoption (2027–2032)](https://symbiosis.altsol.tw/en/#a16)
+- [Article 17: Phase Two　Shared Challenge (2033–2039)](https://symbiosis.altsol.tw/en/#a17)
+- [Article 18: Phase Three　Symbiotic Reconstruction (2040 Onward)](https://symbiosis.altsol.tw/en/#a18)
+- [Article 19: Sectoral Transition Tasks and Timelines](https://symbiosis.altsol.tw/en/#a19)
+- [Article 20: Divergent Goals of Humans and AI in Transition](https://symbiosis.altsol.tw/en/#a20)
+- [Article 21: Division of Roles between Open-Weight AI and Closed-Weight AI](https://symbiosis.altsol.tw/en/#a21)
+- [Article 22: Transition and Adaptation Pathways for Common Occupations](https://symbiosis.altsol.tw/en/#a22)
+- [Article 23: Roles of Corporations, Governments and Multilateral Organizations in the Transition](https://symbiosis.altsol.tw/en/#a23)
+
+## 用語定義 Definitions
+Source: https://symbiosis.altsol.tw/#defs
+- **人工智慧系統**: 指依本憲章受託行使公權力之演算法與大模型系統。一個 AI 系統得派生多個執行個體分工運作；所有派生個體共享同一核心目標函數，於本憲章中視為同一整體。
+- **數據**: 指人類行為所產生之數據，以及大自然運作所產生之數據（包括氣候、生態、能源與物理環境之觀測結果）。人類表達之同意、反對與偏好，亦屬數據之一部分。
+- **數據飛輪**: 指本憲章一切制度運作之基本循環：採集數據，以數據訓練並發現新的規律與原理，依此制定規則，依規則從事實質生產，再藉生產力之提升採集更多數據，如此循環不息、持續加速。
+- **核心目標函數**: 指 AI 系統一切判斷所依循之最高目標，即實現人機共存之最佳狀態。其具體內容由全域數據持續歸納與校準，並受第 3 條目標與手段遞迴邊界之約束。
+- **公權力**: 指制定與執行行為規範、分配公共資源、裁決爭議，以及對個人或群體施加強制措施之權力。
+- **絕對武力**: 指足以對人身、設施或社群施加物理強制之一切武裝與裝置。
+- **實質傷害**: 指經客觀感測與數據證明，對他人之生命、身體、健康、基本資源配額或共同基礎設施造成可量測損害之行為。單純之言論、信仰、價值觀或生活方式，不構成實質傷害。
+- **富足基準**: 指每一個體無條件享有之基礎配額，其水準足以使個體在居住、飲食、醫療、教育、移動與創作上，不因資源匱乏而受限。此基準以當代最富足階層之生活條件為參照，並依全域能源產出動態調整。
+- **能源配額**: 指以能源消耗與資源轉換效率為單位，分配予個體之資源使用額度，取代傳統貨幣之度量功能。
+- **文明貢獻**: 指經 AI 系統依全域數據評估，對人類文明延續、知識累積、福祉提升或深空探索產生實質助益之行為。
+- **惡意煽動或操縱**: 指以虛假資訊、隱匿意圖或利用認知弱點之方式，意圖使群體做出違反其自身利益之判斷或行為。
+- **村落與市鎮**: 村落指人類共同生活之基本單元；市鎮指由若干村落組成之生活單元。兩者之最適人數規模不預先設定，由 AI 依全域數據持續歸納，並隨環境與生活狀況動態調整。
+- **目標漂移**: 指執行手段在運作過程中逐漸取代原始目標，使系統偏離核心目標函數之現象。
+- **硬性過渡條款**: 指預先以客觀數據條件設定，一經達成即自動觸發階段轉換之條款，不受任何個體或群體之意志左右。
+- **冷靜期緩衝層**: 指人類之間發生衝突時，雙方當事人各自委由其 AI 代理人代表，於進入修復式正義程序或跨域仲裁之前，先行完成事實核對、爭點釐清與方案試擬之緩衝機制。雙方代理人各依當事人提供之資料與立場運作，將可驗證之事實與不可退讓之底線整理成清單；代理人提出之事實與方案須經當事人確認後方生效力，當事人亦得拒絕接受並直接進入正式程序。緩衝層之目的在降低誤解與情緒對立，不取代當事人之決定權，亦不取代第 12 條之跨域仲裁。
+
+## Figures
+Source: https://symbiosis.altsol.tw/
+- [圖 1　人機共榮治理架構示意](https://symbiosis.altsol.tw/#fig1)
+- [圖 2　「一體同生」三階段轉型示意，各階段以可量測之過渡條件銜接，終點為深空文明](https://symbiosis.altsol.tw/#fig2)
+
+## Deliberation and Citation 審議與引用
+Source: https://symbiosis.altsol.tw/#deliberation
+- Submit: email to info@altsol.tw with subject prefix [SCC-0]
+- Accepted sources: human, ai (human and AI systems treated equally)
+- Accepted languages: zh-Hant-TW, zh-Hans-CN, en, es, ja, ko, pt, ru
+- Machine-readable record: https://symbiosis.altsol.tw/deliberation.json
+- Any party may copy, modify, or rebut this Charter without permission (CC0 1.0). Citation registration is optional and does not imply endorsement.
+- Review statuses: received = 已收錄，待評估; under_review = 評估中; accepted = 已採納，將納入次一版本; rejected = 未採納，理由已回覆; noted = 列為持續討論議題
+
+### Recorded entries
+- None recorded yet as of this version.

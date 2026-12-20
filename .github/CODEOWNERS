@@ -1,0 +1,10 @@
+# 這份檔案宣告哪些路徑的改動需要維護者看過。
+#
+# 內容類的提案（憲章條文、說明文件）通過安全檢查就可以合併。
+# 這裡列出的是「不是內容」的檔案：授權、審議程序本身、修訂歷史的起算點。
+# 這些檔案一旦被改，整份文件的性質就變了，不是內容好不好的問題。
+
+/LICENSE                    @altsolTW
+/GOVERNANCE.md              @altsolTW
+/docs/GOVERNANCE.en.md      @altsolTW
+/.github/CODEOWNERS         @altsolTW
