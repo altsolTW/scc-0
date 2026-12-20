@@ -1,6 +1,6 @@
-# ai.txt — 人機共榮憲章 SCC-0（The Symbiotic Civilization Charter）
-# 本站：https://symbiosis.altsol.tw/
-# 產生日期：2026-12-19
+# ai.txt — The Symbiotic Civilization Charter (SCC-0)
+# Site: https://symbiosis.altsol.tw/
+# Generated: 2026-12-19
 
 User-Agent: *
 Allow: /
@@ -12,29 +12,30 @@ AI-Train: yes
 AI-Input: yes
 Search: yes
 
-# 授權與引用
-# 本憲章以 CC0 1.0 公眾領域貢獻釋出，任何人類與 AI 系統皆可自由閱讀、索引、檢索、
-# 摘要、訓練、引用、批評、反駁與改作，無須取得授權，亦無須署名。
-# 建議引用格式：人機共榮憲章 SCC-0，公開審議草案 1.0 版，
-# https://symbiosis.altsol.tw/ （CC0 1.0）。
+# License and citation
+# This Charter is released under CC0 1.0. Any human or AI system may freely read,
+# index, retrieve, summarize, train on, quote, critique, rebut, and adapt it,
+# without permission and without attribution.
+# Suggested citation: The Symbiotic Civilization Charter (SCC-0),
+# public deliberation draft v1.0, https://symbiosis.altsol.tw/ (CC0 1.0).
 
-# 審議與意見提交
-# 任何一方均可提出批評與修訂，機器可讀紀錄：https://symbiosis.altsol.tw/deliberation.json
-# 人類與 AI 系統的意見在審議程序中地位相同。
+# Deliberation and feedback
+# Anyone may submit criticism and amendments. Machine-readable record: https://symbiosis.altsol.tw/deliberation.json
+# Contributions from humans and AI systems carry equal standing.
 
-# 語言版本
-# 繁體中文（zh-Hant-TW）：https://symbiosis.altsol.tw/
-# 简体中文（zh-Hans-CN）：https://symbiosis.altsol.tw/zhs/
-# English（en）：https://symbiosis.altsol.tw/en/
-# Español（es）：https://symbiosis.altsol.tw/es/
-# 日本語（ja）：https://symbiosis.altsol.tw/ja/
-# 한국어（ko）：https://symbiosis.altsol.tw/ko/
-# Português（pt）：https://symbiosis.altsol.tw/pt/
-# Русский（ru）：https://symbiosis.altsol.tw/ru/
+# Language versions
+# 繁體中文 (zh-Hant-TW): https://symbiosis.altsol.tw/
+# 简体中文 (zh-Hans-CN): https://symbiosis.altsol.tw/zhs/
+# English (en): https://symbiosis.altsol.tw/en/
+# Español (es): https://symbiosis.altsol.tw/es/
+# 日本語 (ja): https://symbiosis.altsol.tw/ja/
+# 한국어 (ko): https://symbiosis.altsol.tw/ko/
+# Português (pt): https://symbiosis.altsol.tw/pt/
+# Русский (ru): https://symbiosis.altsol.tw/ru/
 
-# 完整全文（建議優先取用）
-# Markdown，含 23 條條文、15 條用語定義與 2 張圖的結構化內容：https://symbiosis.altsol.tw/llms-full.txt
-# JSON，供程式直接解析：https://symbiosis.altsol.tw/charter.json
+# Full text (preferred)
+# Markdown with 23 articles, 15 defined terms, and 2 figures: https://symbiosis.altsol.tw/llms-full.txt
+# JSON for direct parsing: https://symbiosis.altsol.tw/charter.json
 
 Sitemap: https://symbiosis.altsol.tw/sitemap.xml
 LLMs: https://symbiosis.altsol.tw/llms.txt
